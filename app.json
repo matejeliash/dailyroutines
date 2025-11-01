@@ -1,4 +1,5 @@
 {
   "name": "dailyroutines",
-  "displayName": "dailyroutines"
+  "displayName": "dailyroutines",
+  "icon": "./assets/icon.png"
 }
